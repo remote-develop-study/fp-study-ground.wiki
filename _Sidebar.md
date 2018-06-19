@@ -1,4 +1,3 @@
-### 가이드
 - [일정](https://github.com/remote-develop-study/fp-study-ground/wiki/calendar)
 - [팀원](https://github.com/remote-develop-study/fp-study-ground/wiki/member)
 - [공부자료](https://github.com/remote-develop-study/fp-study-ground/wiki/resources)
