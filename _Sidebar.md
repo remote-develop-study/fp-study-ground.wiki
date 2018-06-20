@@ -2,3 +2,4 @@
 - [팀원](https://github.com/remote-develop-study/fp-study-ground/wiki/member)
 - [공부자료](https://github.com/remote-develop-study/fp-study-ground/wiki/resources)
 - [팀 규칙](https://github.com/remote-develop-study/fp-study-ground/wiki/team-rules)
+- [깃헙 플로우](https://github.com/remote-develop-study/fp-study-ground/wiki/github-flow)
