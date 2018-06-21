@@ -45,8 +45,7 @@ $ git remote add upstream https://github.com/remote-develop-study/fp-study-groun
 
 => 제대로된 정보 입력되었는지 확인
 ```bash
-$ git config user.name
-$ git config user.email
+$ git remote -v
 ```
 
 => 정상 결과
