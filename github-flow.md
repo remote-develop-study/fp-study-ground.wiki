@@ -57,14 +57,57 @@ upstream        https://github.com/remote-develop-study/fp-study-ground (push)
 ```
 
 ### 5. 브랜치 생성
-// TODO
+```bash
+// 브랜치 변경과 생성을 동시에함 (local)
+$ git checkout -b 자신의username 
+// 생성된 브랜치를 자신의 저장소에 반영 (origin)
+$ git push --set-upstream origin 자신의username
+// 생성된 브랜치를 오거나이저 저장소에 반영 (upstream)
+git push --set-upstream upstream 자신의username
+```
 
 ---
 
-## Pull 프로세스
-// TODO
+## Pull
+```bash
+$ git pull upstream master
+```
 
 ----
 
-## Push 프로세스
-// TODO
+## Push
+
+origin 브랜치에 푸시하는 과정은 TS 스터디와 동일합니다
+``` bash
+// git add & git commit 완료 후
+$ git push origin 자신의닉네임
+```
+
+---
+
+## Merge Request
+
+1. 브라우저를 통해 저장소 접속 (origin 또는 upstream 상관없음)
+
+2. `Compare & pull request` 클릭
+
+3. base `자신의 브랜치` <= compare `자신의 브랜치` 선택 
+>절대 master 브랜치는 건드리지 않습니다 (본인이 출제할 경우에만 가능)
+
+4. 필히 `diff`(변경사항) 확인 잘못된 코드 입력이 있는지 확인하기 위함
+
+5. pull request `제목`과 `내용` 작성  
+필요에 따라 `Reviewers`와 `Assigners`를 설정해서 코드리뷰가 가능합니다(기본적으로는 셀프 수락 가능)  
+`Labels`은 상황에 맞게 넣어주세요
+
+>**필수사항: 제목, 내용, Labels**
+
+=> `Create pull request` 클릭
+
+---
+## 도움되는 참고 자료
+<https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial>
+
+<https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story>
+
+<https://steemit.com/github/@nadongguri/github-repository-push-pull-request>
