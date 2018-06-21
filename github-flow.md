@@ -1,6 +1,7 @@
 ![Github Flow](https://github.com/remote-develop-study/fp-study-ground/blob/master/fp-study-github-flow.png)
 
 ---
+
 ## 초기화 방법
 
 ### 개인 정보 (충분히 이해하고 인지한 경우 자유롭게 설정)
@@ -55,3 +56,16 @@ origin  https://github.com/자신의username/fp-study-ground.git (push)
 upstream        https://github.com/remote-develop-study/fp-study-ground (fetch)
 upstream        https://github.com/remote-develop-study/fp-study-ground (push)
 ```
+
+### 5. 브랜치 생성
+// TODO
+
+---
+
+## Pull 프로세스
+// TODO
+
+----
+
+## Push 프로세스
+// TODO
