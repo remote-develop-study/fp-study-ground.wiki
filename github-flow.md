@@ -63,7 +63,7 @@ $ git checkout -b 자신의username
 // 생성된 브랜치를 자신의 저장소에 반영 (origin)
 $ git push --set-upstream origin 자신의username
 // 생성된 브랜치를 오거나이저 저장소에 반영 (upstream)
-git push --set-upstream upstream 자신의username
+$ git push --set-upstream upstream 자신의username
 ```
 
 ---
