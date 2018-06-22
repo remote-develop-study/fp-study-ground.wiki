@@ -16,12 +16,12 @@
 
 
 ### 1. 오거나이저의 저장소를 자신의 계정으로 저장소로 `Fork`
-upstream 저장소 URL: <https://github.com/remote-develop-study/fp-study-ground>
+`upstream` 저장소 URL: <https://github.com/remote-develop-study/fp-study-ground>
 
 => 자신의 계정에 저장소 복사됨
-origin 저장소 <https://github.com/자신의username/fp-study-ground>
+`origin` 저장소 <https://github.com/자신의username/fp-study-ground>
 
-### 2. 자신의 계정 저장소 자신의 작업 PC 또는 랩탑 로컬로 `git clone`
+### 2. 자신의 계정 저장소를 작업 PC 또는 랩탑 로컬로 `git clone`
 ```bash
 $ git clone https://github.com/자신의username/fp-study-ground
 ```
