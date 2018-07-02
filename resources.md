@@ -21,4 +21,5 @@
 
 ---
 
-## 기타
+## 아티클
+- [FP 아티클 모음](https://hackernoon.com/functional-programming-paradigms-in-modern-javascript-partial-application-fbd6c9c93a0d)
